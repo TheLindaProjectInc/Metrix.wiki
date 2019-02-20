@@ -3,4 +3,4 @@ As a solution to this problem to ensure Cryptopia is able to return the Linda th
 
 The funds will be returned to Cryptopia once they have outlined how they plan on handling refunding of the Linda to its rightful owners.
 
-If you are one of the 4 account owners of the rewarded wallets please do not attempt to move the funds to avoid any unforeseen loses to your original funds when the inputs become locked. This update will follow the transaction trail and lock each input along the way.
+If you are one of the 4 account owners of the rewarded wallets please do not attempt to move the funds to avoid any unforeseen loses to your original funds when the inputs become locked and please contact the Linda Core Team in Discord. This update will follow the transaction trail and lock each input along the way. 
