@@ -7,5 +7,5 @@ If you are one of the 4 account owners of the rewarded wallets please do not att
 
 If you are the owner of any of these 3 wallets please contact Linda support in Discord ASAP
 * LPAeHVNDtqfzp1BDydgHxdS1DzqVSBu7H1
-* LWQeuh6dn667nWH6CZu84TtBaypZJoTEtL`
-* LbTYnXQmBZpPFbyXYqBb8hYMZkXGcfabaU`
+* LWQeuh6dn667nWH6CZu84TtBaypZJoTEtL
+* LbTYnXQmBZpPFbyXYqBb8hYMZkXGcfabaU
