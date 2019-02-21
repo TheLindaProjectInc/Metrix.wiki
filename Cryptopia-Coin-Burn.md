@@ -6,6 +6,6 @@ The funds will be returned to Cryptopia once they have outlined how they plan on
 If you are one of the 4 account owners of the rewarded wallets please do not attempt to move the funds to avoid any unforeseen loses to your original funds when the inputs become locked and please contact the Linda Core Team in Discord. This update will follow the transaction trail and lock each input along the way. 
 
 If you are the owner of any of these 3 wallets please contact Linda support in Discord ASAP
-LPAeHVNDtqfzp1BDydgHxdS1DzqVSBu7H1
-LWQeuh6dn667nWH6CZu84TtBaypZJoTEtL
-LbTYnXQmBZpPFbyXYqBb8hYMZkXGcfabaU
+* LPAeHVNDtqfzp1BDydgHxdS1DzqVSBu7H1
+* LWQeuh6dn667nWH6CZu84TtBaypZJoTEtL`
+* LbTYnXQmBZpPFbyXYqBb8hYMZkXGcfabaU`
