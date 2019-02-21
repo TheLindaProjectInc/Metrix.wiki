@@ -1,5 +1,5 @@
 Due to a bug in the Bitcoin Core code Cryptopia has suffered a loss of approximately 1.5 Billion Linda which has been paid as minting rewards to 4 different wallets. A full account of the events can be found [here](https://drive.google.com/open?id=1jsxqPrBg7Qrm6CFJbvAMgGs6uIvHpeFu).
-As a solution to this problem to ensure Cryptopia is able to return the Linda they hold to its owners we are releasing a update which will lock the rewarded inputs of the 4 addresses who received the fees and mint new coins to cover the loss to Cryptopia as well as any loss to the 4 wallets whose inputs will be locked.
+As a solution to this problem to ensure Cryptopia is able to return the Linda they hold to its owners we are releasing an update which will lock the rewarded inputs of the 4 addresses who received the fees and only allow them to be sent to a Linda Core Team controlled address.
 
 The funds will be returned to Cryptopia once they have outlined how they plan on handling refunding of the Linda to its rightful owners.
 
