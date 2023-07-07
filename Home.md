@@ -1,1 +1,1 @@
-Welcome to the Linda wiki!
+Welcome to the Metrix wiki!
